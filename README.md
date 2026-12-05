@@ -55,4 +55,4 @@ The repository also contains the board and schematic files (`esp8266-dht.brd`, `
 Stable / low activity
 
 ## License
-MIT — see [LICENSE](LICENSE)
+MIT - see [LICENSE](LICENSE)
