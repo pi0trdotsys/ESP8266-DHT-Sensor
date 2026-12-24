@@ -14,20 +14,20 @@ ESP8266 acts as a web server providing the readings from the DHT sensor (e.g., D
 
 ## Features
 - Real-Time Data Collection: Reads temperature and humidity values from the DHT sensor at regular intervals.
-- Wireless Transmission: Uses Wi-Fi to send data to a web interface or a remote server.
+- Wireless Transmission: Serves the readings over Wi-Fi on a web page.
 - Remote Monitoring: Access the sensor data on any device connected to the same network or via the internet if configured.
-- Local display on an HD44780 LCD (16x2 or 20x4) through an I2C adapter.
+- Local display on a 20x4 HD44780 LCD through an I2C adapter. The sketch uses all four lines, so a 16x2 display needs changes in the code.
 
 ## Hardware Requirements (breadboard)
 - ESP8266 Microcontroller
 - DHT Sensor (e.g., DHT11 or DHT22)
-- LCD HD44780 16x2 or 20x4
+- LCD HD44780 20x4
 - I2C adapter for LCD
 - Jumper Wires
 - Breadboard
 - LED
-- 4.7 kΩ Resistor
-- 220 kΩ Resistor
+- 4.7 kΩ Resistor (DHT data line)
+- 220 Ω Resistor (in series with the LED)
 <div align="left">
     <img src="img/bare_project.jpg" alt="Application Screenshot 2" width="600" style="display: inline-block;"/>
 </div>
