@@ -30,7 +30,7 @@ Płytka ESP8266 odczytuje temperaturę i wilgotność z czujnika DHT11 albo DHT2
 - **Zegar z internetu:** czas pochodzi z serwera NTP, więc niczego nie trzeba ustawiać.
 - **Dioda stanu:** świeci po poprawnym odczycie, gaśnie, gdy czujnik nie odpowiada.
 - **Samo wraca do sieci:** gdy Wi-Fi zniknie, płytka łączy się ponownie.
-- **DHT11 albo DHT22:** czujnik wybierasz, zmieniając jedną linię szkicu.
+- **DHT11 albo DHT22:** czujnik wybierasz na początku szkicu.
 
 ## Jak zacząć
 

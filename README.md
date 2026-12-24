@@ -30,7 +30,7 @@ An ESP8266 board reads the temperature and humidity from a DHT11 or DHT22 sensor
 - **Clock from the internet:** the time comes from an NTP server, so there is nothing to set.
 - **Status LED:** on after a correct reading, off when the sensor does not respond.
 - **Automatic reconnection:** when Wi-Fi goes down, the board connects again by itself.
-- **DHT11 or DHT22:** you choose the sensor by changing one line of the sketch.
+- **DHT11 or DHT22:** you choose the sensor at the top of the sketch.
 
 ## Getting started
 
